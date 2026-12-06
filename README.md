@@ -72,7 +72,7 @@
 
 ## ✦ Hackathons &amp; awards
 
-- 🚀 **NASA Space Apps Challenge 2026** · Global Nominee (team y3m, ML lead)
+- 🚀 **NASA Space Apps Challenge 2026** · (team y3m, ML lead)
 - 🏆 **1st prize**, TEK-UP Digital Kongress
 - 🛡️ **HACK'N'BIZ 2026** · SENTINEL for the NORDA Bank challenge
 - 🩺 **10Alytics Global Hackathon 2026** · PULSE (Health track)
