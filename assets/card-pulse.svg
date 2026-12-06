@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 300" width="560" height="300" style="font-family:'Segoe UI',Helvetica,Arial,sans-serif">
+<style>
+.tw{animation:tw ease-in-out infinite alternate}
+@keyframes tw{from{opacity:.15}to{opacity:.9}}
+.border{stroke-dasharray:120 1600;animation:run 6s linear infinite}
+@keyframes run{to{stroke-dashoffset:-1720}}
+.in{animation:in .9s ease both}
+@keyframes in{from{opacity:0;transform:translateX(-12px)}to{opacity:1;transform:none}}
+.orb{animation:o 4s ease-in-out infinite alternate;transform-origin:470px 80px}
+@keyframes o{to{transform:scale(1.25)}}
+</style>
+<defs><filter id="g"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<radialGradient id="r"><stop offset="0" stop-color="#f472b6" stop-opacity=".55"/><stop offset="1" stop-color="#f472b6" stop-opacity="0"/></radialGradient></defs>
+<rect x="1" y="1" width="558" height="298" rx="20" fill="#05070f" stroke="#1e293b" stroke-width="2"/>
+<circle cx="462" cy="232" r="1.3" fill="#cfe3ff" class="tw" style="animation-duration:4.3s;animation-delay:-5.5s"/>
+<circle cx="250" cy="4" r="1.3" fill="#cfe3ff" class="tw" style="animation-duration:4.4s;animation-delay:-6.0s"/>
+<circle cx="369" cy="47" r="1.3" fill="#cfe3ff" class="tw" style="animation-duration:4.2s;animation-delay:-0.5s"/>
+<circle cx="264" cy="269" r="0.6" fill="#cfe3ff" class="tw" style="animation-duration:3.7s;animation-delay:-0.1s"/>
+<circle cx="375" cy="296" r="0.6" fill="#cfe3ff" class="tw" style="animation-duration:2.9s;animation-delay:-0.7s"/>
+<circle cx="265" cy="83" r="0.8" fill="#cfe3ff" class="tw" style="animation-duration:3.8s;animation-delay:-4.5s"/>
+<circle cx="517" cy="110" r="0.8" fill="#cfe3ff" class="tw" style="animation-duration:4.9s;animation-delay:-0.5s"/>
+<circle cx="352" cy="213" r="1.3" fill="#cfe3ff" class="tw" style="animation-duration:4.7s;animation-delay:-5.3s"/>
+<circle cx="512" cy="16" r="0.6" fill="#cfe3ff" class="tw" style="animation-duration:2.0s;animation-delay:-0.1s"/>
+<circle cx="364" cy="245" r="0.6" fill="#cfe3ff" class="tw" style="animation-duration:3.6s;animation-delay:-1.9s"/>
+<circle cx="336" cy="287" r="1.3" fill="#cfe3ff" class="tw" style="animation-duration:4.4s;animation-delay:-1.9s"/>
+<circle cx="531" cy="218" r="1.3" fill="#cfe3ff" class="tw" style="animation-duration:4.7s;animation-delay:-0.9s"/>
+<circle cx="447" cy="109" r="0.8" fill="#cfe3ff" class="tw" style="animation-duration:4.5s;animation-delay:-2.5s"/>
+<circle cx="216" cy="236" r="1" fill="#cfe3ff" class="tw" style="animation-duration:5.1s;animation-delay:-3.4s"/>
+<circle cx="164" cy="18" r="1" fill="#cfe3ff" class="tw" style="animation-duration:5.5s;animation-delay:-4.4s"/>
+<circle cx="9" cy="45" r="1" fill="#cfe3ff" class="tw" style="animation-duration:4.3s;animation-delay:-5.9s"/>
+<circle cx="138" cy="116" r="1.3" fill="#cfe3ff" class="tw" style="animation-duration:4.4s;animation-delay:-5.4s"/>
+<circle cx="452" cy="85" r="0.6" fill="#cfe3ff" class="tw" style="animation-duration:3.3s;animation-delay:-1.6s"/>
+<circle cx="88" cy="276" r="0.6" fill="#cfe3ff" class="tw" style="animation-duration:3.2s;animation-delay:-0.8s"/>
+<circle cx="499" cy="298" r="0.8" fill="#cfe3ff" class="tw" style="animation-duration:3.1s;animation-delay:-5.1s"/>
+<circle cx="452" cy="205" r="1.3" fill="#cfe3ff" class="tw" style="animation-duration:3.4s;animation-delay:-0.5s"/>
+<circle cx="310" cy="239" r="0.8" fill="#cfe3ff" class="tw" style="animation-duration:5.2s;animation-delay:-4.3s"/>
+<circle cx="550" cy="93" r="0.6" fill="#cfe3ff" class="tw" style="animation-duration:4.7s;animation-delay:-2.8s"/>
+<circle cx="116" cy="76" r="0.6" fill="#cfe3ff" class="tw" style="animation-duration:5.2s;animation-delay:-2.8s"/>
+<circle cx="49" cy="242" r="0.6" fill="#cfe3ff" class="tw" style="animation-duration:2.9s;animation-delay:-3.5s"/>
+<circle cx="502" cy="266" r="1" fill="#cfe3ff" class="tw" style="animation-duration:3.9s;animation-delay:-3.5s"/>
+<circle cx="106" cy="58" r="0.8" fill="#cfe3ff" class="tw" style="animation-duration:5.2s;animation-delay:-1.7s"/>
+<circle cx="324" cy="108" r="0.8" fill="#cfe3ff" class="tw" style="animation-duration:3.0s;animation-delay:-5.5s"/>
+<circle cx="276" cy="260" r="1" fill="#cfe3ff" class="tw" style="animation-duration:4.5s;animation-delay:-4.7s"/>
+<circle cx="87" cy="179" r="1" fill="#cfe3ff" class="tw" style="animation-duration:3.1s;animation-delay:-3.6s"/>
+<circle class="orb" cx="470" cy="80" r="90" fill="url(#r)"/>
+<rect class="border" x="1" y="1" width="558" height="298" rx="20" fill="none" stroke="#f472b6" stroke-width="3" filter="url(#g)"/>
+<g class="in" style="animation-delay:.1s"><text x="28" y="62" fill="#f472b6" font-size="13" letter-spacing="3" font-weight="700">10ALYTICS HACKATHON 2026 · HEALTH</text></g>
+<g class="in" style="animation-delay:.3s"><text x="28" y="110" fill="#fff" font-size="38" font-weight="800" filter="url(#g)">PULSE</text></g>
+<g class="in" style="animation-delay:.5s"><text x="28" y="160" fill="#cbd5e1" font-size="18"><tspan x="28" dy="0">Scores how resilient regional health systems are,</tspan><tspan x="28" dy="26">and crash-tests them</tspan></text></g>
+<g class="in" style="animation-delay:.7s"><rect x="28" y="236" width="66" height="28" rx="14" fill="#f472b6" fill-opacity=".12" stroke="#f472b6"/><text x="61" y="255" fill="#e2e8f0" font-size="13" text-anchor="middle">Python</text><rect x="103.6" y="236" width="111" height="28" rx="14" fill="#f472b6" fill-opacity=".12" stroke="#f472b6"/><text x="159" y="255" fill="#e2e8f0" font-size="13" text-anchor="middle">scikit-learn</text><rect x="224.79999999999998" y="236" width="73" height="28" rx="14" fill="#f472b6" fill-opacity=".12" stroke="#f472b6"/><text x="261" y="255" fill="#e2e8f0" font-size="13" text-anchor="middle">Next.js</text><rect x="308.0" y="236" width="96" height="28" rx="14" fill="#f472b6" fill-opacity=".12" stroke="#f472b6"/><text x="356" y="255" fill="#e2e8f0" font-size="13" text-anchor="middle">TypeScript</text></g>
+</svg>

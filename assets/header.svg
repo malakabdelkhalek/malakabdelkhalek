@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" style="font-family:'Segoe UI',Helvetica,Arial,sans-serif">
+<style>
+.tw{animation:tw ease-in-out infinite alternate}
+@keyframes tw{from{opacity:.15}to{opacity:.9}}
+.name{animation:in 1.2s ease .2s both}
+@keyframes in{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.role{opacity:0;animation:role 12s infinite}
+@keyframes role{0%{opacity:0;transform:translateY(10px)}4%,21%{opacity:1;transform:none}25%,100%{opacity:0;transform:translateY(-10px)}}
+.line{stroke-dasharray:500;stroke-dashoffset:500;animation:draw 2s ease .6s forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+</style>
+<defs><linearGradient id="t" x1="0" x2="1"><stop offset="0" stop-color="#a78bfa"/><stop offset=".5" stop-color="#38bdf8"/><stop offset="1" stop-color="#4ade80"/></linearGradient>
+<filter id="g"><feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<rect width="1200" height="300" rx="24" fill="#05070f"/>
+<circle cx="208" cy="40" r="1.3" fill="#cfe3ff" class="tw" style="animation-duration:4.5s;animation-delay:-4.0s"/>
+<circle cx="898" cy="254" r="0.6" fill="#cfe3ff" class="tw" style="animation-duration:5.1s;animation-delay:-1.8s"/>
+<circle cx="335" cy="80" r="1" fill="#cfe3ff" class="tw" style="animation-duration:5.0s;animation-delay:-1.2s"/>
+<circle cx="297" cy="74" r="0.8" fill="#cfe3ff" class="tw" style="animation-duration:3.1s;animation-delay:-5.4s"/>
+<circle cx="226" cy="19" r="1" fill="#cfe3ff" class="tw" style="animation-duration:6.0s;animation-delay:-3.0s"/>
+<circle cx="278" cy="243" r="1.3" fill="#cfe3ff" class="tw" style="animation-duration:6.0s;animation-delay:-0.6s"/>
+<circle cx="570" cy="246" r="1.3" fill="#cfe3ff" class="tw" style="animation-duration:5.7s;animation-delay:-0.2s"/>
+<circle cx="352" cy="36" r="0.8" fill="#cfe3ff" class="tw" style="animation-duration:4.4s;animation-delay:-5.0s"/>
+<circle cx="233" cy="23" r="0.8" fill="#cfe3ff" class="tw" style="animation-duration:3.8s;animation-delay:-1.6s"/>
+<circle cx="933" cy="284" r="0.6" fill="#cfe3ff" class="tw" style="animation-duration:4.5s;animation-delay:-4.3s"/>
+<circle cx="420" cy="11" r="1" fill="#cfe3ff" class="tw" style="animation-duration:2.6s;animation-delay:-1.2s"/>
+<circle cx="306" cy="180" r="0.8" fill="#cfe3ff" class="tw" style="animation-duration:5.3s;animation-delay:-4.9s"/>
+<circle cx="491" cy="112" r="1" fill="#cfe3ff" class="tw" style="animation-duration:2.3s;animation-delay:-0.2s"/>
+<circle cx="595" cy="145" r="1.3" fill="#cfe3ff" class="tw" style="animation-duration:2.4s;animation-delay:-2.4s"/>
+<circle cx="660" cy="192" r="0.6" fill="#cfe3ff" class="tw" style="animation-duration:4.6s;animation-delay:-2.4s"/>
+<circle cx="325" cy="296" r="1" fill="#cfe3ff" class="tw" style="animation-duration:3.7s;animation-delay:-0.3s"/>
+<circle cx="894" cy="265" r="1.3" fill="#cfe3ff" class="tw" style="animation-duration:3.7s;animation-delay:-5.2s"/>
+<circle cx="1196" cy="109" r="0.8" fill="#cfe3ff" class="tw" style="animation-duration:3.6s;animation-delay:-2.4s"/>
+<circle cx="1130" cy="130" r="0.8" fill="#cfe3ff" class="tw" style="animation-duration:3.7s;animation-delay:-4.9s"/>
+<circle cx="487" cy="265" r="1.3" fill="#cfe3ff" class="tw" style="animation-duration:5.1s;animation-delay:-0.8s"/>
+<circle cx="62" cy="43" r="1.3" fill="#cfe3ff" class="tw" style="animation-duration:2.4s;animation-delay:-3.7s"/>
+<circle cx="445" cy="151" r="0.8" fill="#cfe3ff" class="tw" style="animation-duration:3.4s;animation-delay:-1.0s"/>
+<circle cx="206" cy="20" r="1.3" fill="#cfe3ff" class="tw" style="animation-duration:4.0s;animation-delay:-4.8s"/>
+<circle cx="1160" cy="59" r="0.8" fill="#cfe3ff" class="tw" style="animation-duration:5.3s;animation-delay:-0.3s"/>
+<circle cx="1095" cy="94" r="1.3" fill="#cfe3ff" class="tw" style="animation-duration:2.3s;animation-delay:-4.3s"/>
+<circle cx="826" cy="267" r="0.8" fill="#cfe3ff" class="tw" style="animation-duration:4.5s;animation-delay:-3.7s"/>
+<circle cx="235" cy="142" r="0.8" fill="#cfe3ff" class="tw" style="animation-duration:2.2s;animation-delay:-5.6s"/>
+<circle cx="188" cy="108" r="0.8" fill="#cfe3ff" class="tw" style="animation-duration:3.0s;animation-delay:-4.3s"/>
+<circle cx="1077" cy="12" r="0.6" fill="#cfe3ff" class="tw" style="animation-duration:4.7s;animation-delay:-1.9s"/>
+<circle cx="468" cy="137" r="1" fill="#cfe3ff" class="tw" style="animation-duration:4.6s;animation-delay:-1.8s"/>
+<circle cx="299" cy="117" r="1" fill="#cfe3ff" class="tw" style="animation-duration:3.8s;animation-delay:-2.6s"/>
+<circle cx="28" cy="186" r="1.3" fill="#cfe3ff" class="tw" style="animation-duration:3.9s;animation-delay:-2.7s"/>
+<circle cx="742" cy="246" r="0.8" fill="#cfe3ff" class="tw" style="animation-duration:5.2s;animation-delay:-2.4s"/>
+<circle cx="81" cy="108" r="1" fill="#cfe3ff" class="tw" style="animation-duration:2.4s;animation-delay:-2.7s"/>
+<circle cx="612" cy="12" r="0.8" fill="#cfe3ff" class="tw" style="animation-duration:2.3s;animation-delay:-4.4s"/>
+<circle cx="933" cy="153" r="0.6" fill="#cfe3ff" class="tw" style="animation-duration:5.0s;animation-delay:-5.4s"/>
+<circle cx="783" cy="235" r="0.6" fill="#cfe3ff" class="tw" style="animation-duration:5.4s;animation-delay:-6.0s"/>
+<circle cx="879" cy="244" r="0.8" fill="#cfe3ff" class="tw" style="animation-duration:2.5s;animation-delay:-5.3s"/>
+<circle cx="345" cy="243" r="0.8" fill="#cfe3ff" class="tw" style="animation-duration:4.7s;animation-delay:-4.3s"/>
+<circle cx="265" cy="250" r="1" fill="#cfe3ff" class="tw" style="animation-duration:2.6s;animation-delay:-5.4s"/>
+<circle cx="330" cy="245" r="0.8" fill="#cfe3ff" class="tw" style="animation-duration:3.0s;animation-delay:-5.8s"/>
+<circle cx="576" cy="178" r="0.8" fill="#cfe3ff" class="tw" style="animation-duration:3.3s;animation-delay:-0.2s"/>
+<circle cx="219" cy="48" r="1" fill="#cfe3ff" class="tw" style="animation-duration:4.7s;animation-delay:-5.4s"/>
+<circle cx="202" cy="235" r="0.6" fill="#cfe3ff" class="tw" style="animation-duration:5.1s;animation-delay:-0.3s"/>
+<circle cx="1030" cy="290" r="1.3" fill="#cfe3ff" class="tw" style="animation-duration:4.2s;animation-delay:-3.5s"/>
+<circle cx="1059" cy="31" r="1.3" fill="#cfe3ff" class="tw" style="animation-duration:5.0s;animation-delay:-2.2s"/>
+<circle cx="451" cy="111" r="0.8" fill="#cfe3ff" class="tw" style="animation-duration:3.4s;animation-delay:-4.6s"/>
+<circle cx="531" cy="53" r="0.6" fill="#cfe3ff" class="tw" style="animation-duration:3.2s;animation-delay:-3.1s"/>
+<circle cx="372" cy="290" r="1" fill="#cfe3ff" class="tw" style="animation-duration:4.9s;animation-delay:-4.5s"/>
+<circle cx="266" cy="87" r="1.3" fill="#cfe3ff" class="tw" style="animation-duration:3.7s;animation-delay:-2.2s"/>
+<circle cx="57" cy="147" r="0.6" fill="#cfe3ff" class="tw" style="animation-duration:2.1s;animation-delay:-0.0s"/>
+<circle cx="426" cy="32" r="1" fill="#cfe3ff" class="tw" style="animation-duration:4.1s;animation-delay:-2.5s"/>
+<circle cx="361" cy="40" r="1" fill="#cfe3ff" class="tw" style="animation-duration:4.5s;animation-delay:-2.8s"/>
+<circle cx="162" cy="281" r="0.8" fill="#cfe3ff" class="tw" style="animation-duration:4.8s;animation-delay:-2.7s"/>
+<circle cx="76" cy="43" r="1" fill="#cfe3ff" class="tw" style="animation-duration:3.6s;animation-delay:-1.6s"/>
+<circle cx="14" cy="193" r="1" fill="#cfe3ff" class="tw" style="animation-duration:4.4s;animation-delay:-3.5s"/>
+<circle cx="722" cy="155" r="1.3" fill="#cfe3ff" class="tw" style="animation-duration:3.0s;animation-delay:-5.4s"/>
+<circle cx="53" cy="159" r="1.3" fill="#cfe3ff" class="tw" style="animation-duration:2.7s;animation-delay:-1.0s"/>
+<circle cx="1094" cy="31" r="0.8" fill="#cfe3ff" class="tw" style="animation-duration:2.6s;animation-delay:-1.2s"/>
+<circle cx="730" cy="152" r="1.3" fill="#cfe3ff" class="tw" style="animation-duration:5.3s;animation-delay:-1.0s"/>
+<circle cx="371" cy="90" r="0.6" fill="#cfe3ff" class="tw" style="animation-duration:6.0s;animation-delay:-4.3s"/>
+<circle cx="574" cy="162" r="1.3" fill="#cfe3ff" class="tw" style="animation-duration:5.4s;animation-delay:-4.5s"/>
+<circle cx="558" cy="223" r="1.3" fill="#cfe3ff" class="tw" style="animation-duration:2.7s;animation-delay:-6.0s"/>
+<circle cx="314" cy="193" r="0.6" fill="#cfe3ff" class="tw" style="animation-duration:3.3s;animation-delay:-4.5s"/>
+<circle cx="834" cy="254" r="0.6" fill="#cfe3ff" class="tw" style="animation-duration:3.1s;animation-delay:-3.3s"/>
+<circle cx="523" cy="237" r="1" fill="#cfe3ff" class="tw" style="animation-duration:3.2s;animation-delay:-5.6s"/>
+<circle cx="1073" cy="26" r="0.6" fill="#cfe3ff" class="tw" style="animation-duration:2.7s;animation-delay:-5.4s"/>
+<circle cx="1010" cy="61" r="0.8" fill="#cfe3ff" class="tw" style="animation-duration:5.0s;animation-delay:-2.0s"/>
+<circle cx="1056" cy="99" r="0.8" fill="#cfe3ff" class="tw" style="animation-duration:3.5s;animation-delay:-5.1s"/>
+<circle cx="1106" cy="294" r="1.3" fill="#cfe3ff" class="tw" style="animation-duration:3.9s;animation-delay:-3.2s"/>
+<circle cx="8" cy="8" r="0.8" fill="#cfe3ff" class="tw" style="animation-duration:4.3s;animation-delay:-1.8s"/>
+<circle cx="254" cy="187" r="0.6" fill="#cfe3ff" class="tw" style="animation-duration:4.3s;animation-delay:-1.0s"/>
+<circle cx="39" cy="34" r="0.8" fill="#cfe3ff" class="tw" style="animation-duration:3.4s;animation-delay:-0.9s"/>
+<circle cx="34" cy="12" r="0.6" fill="#cfe3ff" class="tw" style="animation-duration:4.8s;animation-delay:-4.4s"/>
+<circle cx="79" cy="177" r="1" fill="#cfe3ff" class="tw" style="animation-duration:2.8s;animation-delay:-5.7s"/>
+<circle cx="641" cy="199" r="1.3" fill="#cfe3ff" class="tw" style="animation-duration:2.4s;animation-delay:-1.2s"/>
+<circle cx="134" cy="10" r="0.6" fill="#cfe3ff" class="tw" style="animation-duration:5.3s;animation-delay:-3.8s"/>
+<circle cx="345" cy="30" r="0.6" fill="#cfe3ff" class="tw" style="animation-duration:5.2s;animation-delay:-3.9s"/>
+<circle cx="353" cy="101" r="1" fill="#cfe3ff" class="tw" style="animation-duration:2.1s;animation-delay:-1.5s"/>
+<circle cx="339" cy="215" r="1" fill="#cfe3ff" class="tw" style="animation-duration:5.6s;animation-delay:-4.6s"/>
+<circle cx="722" cy="143" r="1" fill="#cfe3ff" class="tw" style="animation-duration:4.5s;animation-delay:-0.2s"/>
+<circle cx="496" cy="131" r="0.6" fill="#cfe3ff" class="tw" style="animation-duration:3.4s;animation-delay:-4.2s"/>
+<circle cx="645" cy="65" r="0.6" fill="#cfe3ff" class="tw" style="animation-duration:4.3s;animation-delay:-1.7s"/>
+<circle cx="523" cy="157" r="1" fill="#cfe3ff" class="tw" style="animation-duration:5.0s;animation-delay:-5.9s"/>
+<circle cx="5" cy="147" r="1.3" fill="#cfe3ff" class="tw" style="animation-duration:4.8s;animation-delay:-5.0s"/>
+<circle cx="1161" cy="178" r="1" fill="#cfe3ff" class="tw" style="animation-duration:4.3s;animation-delay:-1.0s"/>
+<circle cx="978" cy="281" r="0.8" fill="#cfe3ff" class="tw" style="animation-duration:4.0s;animation-delay:-0.7s"/>
+<circle cx="764" cy="24" r="0.6" fill="#cfe3ff" class="tw" style="animation-duration:4.5s;animation-delay:-2.1s"/>
+<circle cx="482" cy="118" r="0.6" fill="#cfe3ff" class="tw" style="animation-duration:3.7s;animation-delay:-3.9s"/>
+<circle cx="446" cy="91" r="1.3" fill="#cfe3ff" class="tw" style="animation-duration:5.6s;animation-delay:-3.0s"/>
+<g class="name"><text x="600.0" y="130" fill="url(#t)" font-size="64" font-weight="800" text-anchor="middle" filter="url(#g)">Hi, I&#8217;m Malak Abdelkhalek</text></g>
+<line class="line" x1="350.0" y1="155" x2="850.0" y2="155" stroke="url(#t)" stroke-width="2"/>
+<text x="600.0" y="200" class="role" style="animation-delay:0s" fill="#7dd3fc" font-size="26" text-anchor="middle">AI Engineer in the making</text><text x="600.0" y="200" class="role" style="animation-delay:3s" fill="#7dd3fc" font-size="26" text-anchor="middle">Agents · RAG · Computer Vision</text><text x="600.0" y="200" class="role" style="animation-delay:6s" fill="#7dd3fc" font-size="26" text-anchor="middle">Data Science &amp; AI @ TEK-UP</text><text x="600.0" y="200" class="role" style="animation-delay:9s" fill="#7dd3fc" font-size="26" text-anchor="middle">Edge AI · MLOps · Kubernetes</text>
+<text x="600.0" y="260" fill="#94a3b8" font-size="16" text-anchor="middle" letter-spacing="2">TUNIS 🇹🇳 · OPEN TO INTERNSHIPS &amp; FREELANCE</text>
+</svg>
